@@ -1,0 +1,4 @@
+EQ001,Prensa Hidráulica,activo
+EQ002,Torno CNC,inactivo
+EQ003,Soldadora MIG,activo
+EQ004,Fresadora,inactivo
