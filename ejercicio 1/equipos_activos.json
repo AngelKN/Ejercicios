@@ -1,0 +1,12 @@
+[
+    {
+        "codigo": "EQ001",
+        "nombre": "Prensa Hidr\u00c3\u00a1ulica",
+        "estado": "activo"
+    },
+    {
+        "codigo": "EQ003",
+        "nombre": "Soldadora MIG",
+        "estado": "activo"
+    }
+]
